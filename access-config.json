@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-10-01",
+  "version": "2026-11-17-01",
   "algorithm": "AES-GCM",
   "compression": "gzip",
   "kdf": {
@@ -23,15 +23,15 @@
     },
     {
       "role": "employee",
-      "expiresAt": "2026-11-17T23:59:59+08:00",
-      "salt": "+6YpOzIpEJ0CI7PYiXoVXw==",
-      "iv": "qtvW8Ld+gkuKllpU",
-      "tag": "fGRtfj2ndXZMf+0Uo236wQ==",
-      "wrappedKey": "1ECI6BUIaJpoIMe7haC1lzrG/ajZ1WUi+umrqEhVKcs=",
+      "expiresAt": "2026-11-24T23:59:59+08:00",
+      "salt": "7Zeh4T1BSz7DyrXcErg8qA==",
+      "iv": "Z+WmL42wpLOXB6C6",
+      "tag": "6Kk672dfmKQBruKhK6fuYQ==",
+      "wrappedKey": "IB7YaVpRb02LjhBSR1aqR4uC4uFcQLRG6bjK5qSLSQ8=",
       "data": {
         "url": "case-data-employee.enc",
-        "iv": "Wccf6BpojFzzUpBo",
-        "tag": "PMlRdv9jAsis1ryLr2nDJA=="
+        "iv": "d/Lg8NNdcQ0OkV2l",
+        "tag": "rodeBjv1uBm4Zife67VldQ=="
       }
     }
   ]
